@@ -18,7 +18,7 @@ Ok, so to get the CWRC-GitWriter-Dev to use our new code, we modify the dependen
         - first refresh master from github: git checkout master; git pull origin master
         - merge anything new from master into branch: git checkout 'branchname'; git merge master
         - squash merge the branch into master: git checkout master; git merge --squash ‘branchname’
-11. Now commit the branch with git-cz (npm run cm) to create the right commit message that will ultimately trigger a new NPM release (after running the travis build and associated tests).   This commit will also close the github issue.  Push the comit up to Github
-12. Move the issue into the ZenHub Done pipeline.
-13.  Once the new NPM package is created,  update package.json in the CWRC-GitWriter to use the new NPM package, build and deploy the CWRC-GitWriter to the prod server.
-14.  Similarly, update the package.json of the  CWRC-GitWriter-Dev to use the new NPM package (rather than the branch we pointed it at earlier), build it, and deploy it to the dev server.
+12. Now commit the branch with git-cz (npm run cm) to create the right commit message that will ultimately trigger a new NPM release (after running the travis build and associated tests).   This commit will also close the github issue.  Push the comit up to Github
+13. Move the issue into the ZenHub Done pipeline.
+14.  Once the new NPM package is created,  update package.json in the CWRC-GitWriter to use the new NPM package, build and deploy the CWRC-GitWriter to the prod server.
+15.  Similarly, update the package.json of the  CWRC-GitWriter-Dev to use the new NPM package (rather than the branch we pointed it at earlier), build it, and deploy it to the dev server.
