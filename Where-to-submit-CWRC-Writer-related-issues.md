@@ -1,4 +1,4 @@
-----------
+# General
 
 CWRC-WriterBase (https://github.com/cwrc/CWRC-WriterBase) - basic CWRC-Writer functionality and layout
 
@@ -6,6 +6,8 @@ CWRC-GitWriter (https://github.com/cwrc/CWRC-GitWriter) - GitHub Sandbox functio
 
 
 CWRC-PublicEntityDialogs (https://github.com/cwrc/CWRC-PublicEntityDialogs) - external entity lookups
+
+# CWRC-specific
 
 TBD - CWRC entity lookups
 
